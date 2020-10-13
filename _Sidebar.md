@@ -1,0 +1,12 @@
+## EasyAdmin Wiki
+-  [Installing EasyAdmin](0.-Installing-EasyAdmin,-TL;DR-Edition)
+    - [EasyAdmin: Web Setup](WebAdmin-Features)
+-  [Configuring EasyAdmin](1.-Configuring-EasyAdmin)
+   - [Custom Banlists](Custom-Banlist-Plugins)
+   - [Webhook Admin Log](Monitoring-Actions-via-Webhook)
+   - [Discord as Screenshot Uploader](Configuring-Discord-as-Screenshot-Uploader)
+-  [Configuring Permissions](2.-Configuring-Permissions)
+-  [Adding Admins](3.-Adding-Admins)
+   - [Admin Commands](List-of-Commands)
+-  [Troubleshooting](4.-Troubleshooting)
+- [Translating EasyAdmin](Translating-EasyAdmin)
